@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+  <linearGradient id="bg" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#17937B"/><stop offset=".55" stop-color="#0B6254"/><stop offset="1" stop-color="#063D34"/></linearGradient>
+  <radialGradient id="glow" cx=".3" cy=".12" r=".75"><stop offset="0" stop-color="#7FE6CF" stop-opacity=".38"/><stop offset="1" stop-color="#7FE6CF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D4A3F"/><stop offset="1" stop-color="#052923"/></linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CEBD5"/><stop offset="1" stop-color="#2FA88F"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EBE6"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#F0A030"/></linearGradient>
+</defs><rect width="1024" height="1024" rx="228" fill="url(#bg)"/><rect width="1024" height="1024" rx="228" fill="url(#glow)"/><g transform="translate(512 512) scale(1.08) translate(-512 -512)">
+  <path d="M328 420V164L358.7 198L389.3 164L420.0 198L450.7 164L481.3 198L512.0 164L542.7 198L573.3 164L604.0 198L634.7 164L665.3 198L696.0 164V420z" fill="url(#paper)" stroke="#F6FAF8" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M402 246h132M402 300h220" stroke="#0B6254" stroke-width="26" stroke-linecap="round"/>
+    <rect x="304" y="790" width="104" height="72" rx="20" fill="#1F7F6C"/><rect x="616" y="790" width="104" height="72" rx="20" fill="#1F7F6C"/>
+  <path d="M328 352v-26h368v26z" fill="#0B4A3F" opacity=".2"/>
+  <rect x="212" y="352" width="600" height="472" rx="64" fill="url(#door)"/>
+  <rect x="225" y="365" width="574" height="446" rx="51" fill="none" stroke="url(#rim)" stroke-width="26"/>
+  <circle cx="474" cy="588" r="146" fill="none" stroke="#2B6A5D" stroke-width="40"/>
+  <path d="M474.0 442.0A146 146 0 1 1 329.4 608.3" fill="none" stroke="url(#amber)" stroke-width="40" stroke-linecap="round"/>
+  <path d="M474.0 504.0L474 588L532.3 619.0" stroke="#F4FBF8" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M712 520v136" stroke="#6FDCC4" stroke-width="34" stroke-linecap="round"/></g></svg>
